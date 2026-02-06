@@ -1,3 +1,5 @@
 hello good morning.
 this is mountblue.
 It provides three months of bootcamp.
+
+This bootcamp invloves training on technologies sucha as python,javascript, html,css and react.
